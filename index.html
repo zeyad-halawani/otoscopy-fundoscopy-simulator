@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Oto &amp; Fundus · otoscopy and fundoscopy trainer</title>
+<meta name="description" content="Offline educational otoscopy and fundoscopy simulator for family medicine. Not for clinical use.">
+<link rel="stylesheet" href="assets/app.css">
+<script>
+window.__errors = [];
+window.addEventListener('error', function (e) {
+  window.__errors.push(String((e && e.message) || 'error'));
+});
+</script>
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="logo" aria-hidden="true"></span>
+    <div>
+      <b data-i="brand">Oto &amp; Fundus</b>
+      <small data-i="brandSub">Family medicine · v1 · educational</small>
+    </div>
+  </div>
+  <nav class="tabs" aria-label="Sections">
+    <button type="button" class="tab" data-act="nav" data-page="home" data-i="tabHome">Home</button>
+    <button type="button" class="tab" data-act="nav" data-page="scope" data-i="tabScope">Scope</button>
+    <button type="button" class="tab" data-act="nav" data-page="technique" data-i="tabTechnique">Technique</button>
+    <button type="button" class="tab" data-act="nav" data-page="anatomy" data-i="tabAnatomy">Anatomy</button>
+    <button type="button" class="tab" data-act="nav" data-page="findings" data-i="tabFindings">Findings</button>
+    <button type="button" class="tab" data-act="nav" data-page="cases" data-i="tabCases">Cases</button>
+    <button type="button" class="tab" data-act="nav" data-page="quiz" data-i="tabQuiz">Quiz</button>
+    <button type="button" class="tab" data-act="nav" data-page="drills" data-i="tabDrills">Drills</button>
+    <button type="button" class="tab" data-act="nav" data-page="credits" data-i="tabCredits">Credits</button>
+  </nav>
+  <div class="tools">
+    <button type="button" class="tbtn" id="btnLang" data-act="lang" data-i="langBtn">عربي</button>
+    <button type="button" class="tbtn" data-act="help" data-i="help" title="Keys">?</button>
+  </div>
+</header>
+
+<main class="app" id="app"></main>
+
+<footer class="disc"><b data-i="discB">Educational simulation. Not a medical device and not for clinical use.</b> <span data-i="disc">Cases are fictional. Photographs are openly licensed (see Credits). Anything drawn here is an original illustration. Nothing is sent off this device.</span></footer>
+
+<div class="modal" id="splash" hidden>
+  <div class="mbox">
+    <span class="badge" data-i="disclaimer">Educational use only. Not for clinical decisions.</span>
+    <h1 data-i="splashH">Look before you call it normal</h1>
+    <p class="lead" data-i="splashLead"></p>
+    <ul>
+      <li data-i="splash1"></li>
+      <li data-i="splash2"></li>
+      <li data-i="splash3"></li>
+    </ul>
+    <p class="muted" data-i="splashNote"></p>
+    <div class="row">
+      <button type="button" class="ab" data-act="splash-go" data-i="splashGo">Start</button>
+      <button type="button" class="ab ghost" data-act="lang" id="splashLang">عربي</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="help" hidden>
+  <div class="mbox">
+    <h2 data-i="helpTitle">Keys</h2>
+    <div class="keys">
+      <kbd>← → ↑ ↓</kbd><span data-i="kArrows"></span>
+      <kbd>Shift ↑↓</kbd><span data-i="kLight"></span>
+      <kbd>+ −</kbd><span data-i="kZoom"></span>
+      <kbd>[ ]</kbd><span data-i="kFocus"></span>
+      <kbd>L</kbd><span data-i="kLabels"></span>
+      <kbd>B</kbd><span data-i="kPneu"></span>
+    </div>
+    <p data-i="kLang"></p>
+    <button type="button" class="ab" data-act="close" data-i="close">Close</button>
+  </div>
+</div>
+
+<pre id="selftest" hidden></pre>
+
+<script src="assets/i18n.js"></script>
+<script src="assets/content.js"></script>
+<script src="assets/draw.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
